@@ -122,7 +122,7 @@ const views = {
         <h1>Your happiness comes in little cups.</h1>
         <a class="btn gold" href="#/shop">Explore flavours →</a></div></section>
       <h2>Featured flavours</h2><div class="grid">${PRODUCTS.filter((p) => p.kind === "flavour").map(card).join("")}</div>
-      // <h2>Special combo offers</h2><div class="grid">${PRODUCTS.filter((p) => p.kind === "combo").map(card).join("")}</div>`;
+      <!-- <h2>Special combo offers</h2><div class="grid">${PRODUCTS.filter((p) => p.kind === "combo").map(card).join("")}</div> -->`;
   },
   shop() {
     return `<h2>Flavour collection</h2>
