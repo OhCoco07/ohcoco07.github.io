@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OH! COCO — Your little world of chocolate</title>
+  <meta name="description" content="Chocolate-shell dessert cups crafted for your sweetest cravings.">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#/home">OH! COCO</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/home" data-nav="home"><span aria-hidden="true">⌂</span>Home</a>
+        <a href="#/shop" data-nav="shop"><span aria-hidden="true">▦</span>Shop</a>
+        <a href="#/cart" data-nav="cart"><span aria-hidden="true">👜</span>Cart <b id="count" hidden></b></a>
+        <a href="#/orders" data-nav="orders"><span aria-hidden="true">☺</span>My orders</a>
+      </nav>
+    </div>
+  </header>
+  <main id="app" class="wrap"></main>
+  <footer>Small Cups. Big Chocolate Energy.</footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:24px">Please turn on JavaScript to order.</p></noscript>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
